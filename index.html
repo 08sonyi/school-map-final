@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>홍천여고 지도</title>
+
+  <style>
+    body {
+      text-align: center;
+      background-color: #f2f2f2;
+      font-family: sans-serif;
+    }
+
+    img {
+      width: 80%;
+      margin-top: 20px;
+    }
+    button {
+  padding: 12px 20px;
+  margin: 10px;
+  font-size: 18px;
+  border: none;
+  border-radius: 10px;
+  background-color: #4a90e2;
+  color: white;
+  cursor: pointer;
+}
+  </style>
+  
+</head>
+
+<body>
+
+  <h1>홍천여고 지도</h1>
+
+  <img src="images/1.png">
+
+  <br><br>
+
+<a href="main.html">
+  <button>본관</button>
+</a>
+<a href="global.html">
+  <button>글로벌관</button>
+</a>
+<a href="fusion.html">
+  <button>융합인재관</button>
+</a>
+
+<h2>길안내</h2>
+
+<select id="start">
+
+
+<option value="">출발 위치 선택</option>
+
+<option disabled>──────────────</option>
+<option value="가사실">가사실</option>
+<option value="통합교육지원실">통합교육지원실</option>
+<option value="위클래스">위클래스</option>
+
+<option disabled>──────────────</option>
+<option value="기숙사자습실">기숙사자습실</option>
+<option value="기숙사부">기숙사부</option>
+
+<option disabled>──────────────</option>
+<option value="1학년 5반~6반">1학년 5반~6반</option>
+<option value="드림쉼터">드림쉼터</option>
+<option value="컴퓨터실2">컴퓨터실2</option>
+
+<option disabled>──────────────</option>
+<option value="1학년 1반~4반">1학년 1반~4반</option>
+
+<option disabled>──────────────</option>
+<option value="급식실">급식실</option>
+
+<option disabled>──────────────</option>
+<option value="과학1실">과학1실</option>
+<option value="과학2실">과학2실</option>
+<option value="과학3실">과학3실</option>
+<option value="과학부">과학부</option>
+<option value="교무실4">교무실4</option>
+<option value="자치회실">자치회실</option>
+<option value="과학미디어센터">과학미디어센터</option>
+
+<option disabled>──────────────</option>
+<option value="미술실">미술실</option>
+<option value="다목적실3">다목적실3</option>
+<option value="스터디카페">스터디카페</option>
+<option value="외국어학습실습실">외국어학습실습실</option>
+
+<option disabled>──────────────</option>
+<option value="교무실1">교무실1</option>
+<option value="교장실">교장실</option>
+<option value="교감실">교감실</option>
+<option value="행정실">행정실</option>
+<option value="보건실">보건실</option>
+<option value="컴퓨터실1">컴퓨터실1</option>
+<option value="2학년 1반~3반">2학년 1반~3반</option>
+<option value="교무실2">교무실2</option>
+<option value="2학년 4반~6반">2학년 4반~6반</option>
+<option value="다목적실1">다목적실1</option>
+<option value="채움홀">채움홀</option>
+
+<option disabled>──────────────</option>
+<option value="도서관열람실">도서관열람실</option>
+<option value="소회의실">소회의실</option>
+<option value="대회의실">대회의실</option>
+<option value="방송실">방송실</option>
+<option value="교무실3">교무실3</option>
+<option value="야자실">야자실</option>
+<option value="3학년 1반~4반">3학년 1반~4반</option>
+<option value="3학년부">3학년부</option>
+<option value="3학년 5반~6반">3학년 5반~6반</option>
+<option value="다목적실2">다목적실2</option>
+
+</select>
+
+<br><br>
+
+<select id="end">
+
+
+<option value="">도착 위치 선택</option>
+
+<option disabled>──────────────</option>
+<option value="가사실">가사실</option>
+<option value="통합교육지원실">통합교육지원실</option>
+<option value="위클래스">위클래스</option>
+
+<option disabled>──────────────</option>
+<option value="기숙사자습실">기숙사자습실</option>
+<option value="기숙사부">기숙사부</option>
+
+<option disabled>──────────────</option>
+<option value="1학년 5반~6반">1학년 5반~6반</option>
+<option value="드림쉼터">드림쉼터</option>
+<option value="컴퓨터실2">컴퓨터실2</option>
+
+<option disabled>──────────────</option>
+<option value="1학년 1반~4반">1학년 1반~4반</option>
+
+<option disabled>──────────────</option>
+<option value="급식실">급식실</option>
+
+<option disabled>──────────────</option>
+<option value="과학1실">과학1실</option>
+<option value="과학2실">과학2실</option>
+<option value="과학3실">과학3실</option>
+<option value="과학부">과학부</option>
+<option value="교무실4">교무실4</option>
+<option value="자치회실">자치회실</option>
+<option value="과학미디어센터">과학미디어센터</option>
+
+<option disabled>──────────────</option>
+<option value="미술실">미술실</option>
+<option value="다목적실3">다목적실3</option>
+<option value="스터디카페">스터디카페</option>
+<option value="외국어학습실습실">외국어학습실습실</option>
+
+<option disabled>──────────────</option>
+<option value="교무실1">교무실1</option>
+<option value="교장실">교장실</option>
+<option value="교감실">교감실</option>
+<option value="행정실">행정실</option>
+<option value="보건실">보건실</option>
+<option value="컴퓨터실1">컴퓨터실1</option>
+<option value="2학년 1반~3반">2학년 1반~3반</option>
+<option value="교무실2">교무실2</option>
+<option value="2학년 4반~6반">2학년 4반~6반</option>
+<option value="다목적실1">다목적실1</option>
+<option value="채움홀">채움홀</option>
+
+<option disabled>──────────────</option>
+<option value="도서관열람실">도서관열람실</option>
+<option value="소회의실">소회의실</option>
+<option value="대회의실">대회의실</option>
+<option value="방송실">방송실</option>
+<option value="교무실3">교무실3</option>
+<option value="야자실">야자실</option>
+<option value="3학년 1반~4반">3학년 1반~4반</option>
+<option value="3학년부">3학년부</option>
+<option value="3학년 5반~6반">3학년 5반~6반</option>
+<option value="다목적실2">다목적실2</option>
+</select>
+
+<br><br>
+
+<button onclick="guide()">길안내 시작</button>
+
+<h3 id="result"></h3>
+
+
+<script>
+
+function guide() {
+
+const start = document.getElementById("start").value.trim().replace(/\s+/g, "");
+const end = document.getElementById("end").value.trim().replace(/\s+/g, "");
+  const startInfo = placeInfo[start];
+  const endInfo = placeInfo[end];
+
+  let result = "";
+
+  // ================= 오류 =================
+  if (!startInfo || !endInfo) {
+    result = "위치 정보를 다시 선택해주세요.";
+  }
+
+  else if (start === end) {
+    result = "현재 같은 위치입니다.";
+  }
+// ================= 같은 건물 =================
+  else if (startInfo.building === endInfo.building) {
+
+    if (startInfo.floor === endInfo.floor) {
+      result =
+        "같은 층입니다. 복도를 따라 이동하세요.<br><br>" +
+        "자세한 위치는 해당 건물 지도를 참고해주세요.";
+    }
+
+    else {
+      result =
+        "같은 건물입니다. " +
+        endInfo.floor +
+        "층으로 이동해주세요.<br><br>" +
+        "자세한 위치는 해당 건물 지도를 참고해주세요.";
+    }
+  }
+  // ================= 글로벌 ↔ 융합 =================
+  else if (
+    (startInfo.building === "글로벌관" && endInfo.building === "융합인재관") ||
+    (startInfo.building === "융합인재관" && endInfo.building === "글로벌관")
+  ) {
+
+    result =
+      startInfo.building +
+      "에서 연결통로를 이용하여 " +
+      endInfo.building + " " + endInfo.floor +
+      "층으로 이동해주세요.<br><br>" +
+      "자세한 위치는 해당 건물 지도를 참고해주세요.";
+  }
+
+  // ================= 본관 이동 =================
+  else if (endInfo.building === "본관") {
+
+    const left1 = ["교무실1","교감실","행정실","보건실","컴퓨터실1"];
+    const right1 = ["2학년 1반~3반","교무실2"];
+    const corner1 = ["2학년 4반~6반","채움홀"];
+
+    const left2 = ["도서관열람실","소회의실","대회의실","방송실","교무실3","야자실"];
+    const right2 = ["3학년 1반~4반","3학년부","3학년 5반~6반"];
+
+    let direction = "";
+
+    // ===== 1층 =====
+    if (endInfo.floor === 1) {
+
+      if (left1.includes(end)) {
+        direction =
+          "연결통로를 이용하여 본관으로 이동한 뒤,<br>" +
+          "연결통로 바로 앞 계단으로 내려가 왼쪽으로 이동하세요.";
+      }
+
+      else if (right1.includes(end)) {
+        direction =
+          "연결통로를 이용하여 본관으로 이동한 뒤,<br>" +
+          "연결통로 바로 앞 계단으로 내려가 오른쪽으로 이동하세요.";
+      }
+
+      else if (corner1.includes(end)) {
+        direction =
+          "연결통로를 이용하여 본관으로 이동한 뒤,<br>" +
+          "연결통로 바로 앞 계단으로  내려가 오른쪽으로 이동 후 코너를 돌아 이동하세요.";
+      }
+
+      else {
+        direction =
+          "연결통로를 이용하여 본관으로 이동한 뒤,<br>" +
+          "해당 구역 안내를 따라 이동하세요.";
+      }
+    }
+
+    // ===== 2층 =====
+    else if (endInfo.floor === 2) {
+
+      if (left2.includes(end)) {
+        direction =
+          "연결통로를 이용하여 본관으로 이동한 뒤,<br>" +
+          "연결통로 바로 앞 계단 기준 왼쪽으로 이동하세요.";
+      }
+
+      else if (right2.includes(end)) {
+        direction =
+          "연결통로를 이용하여 본관으로 이동한 뒤,<br>" +
+          "연결통로 바로 앞 계단 기준 오른쪽으로 이동하세요.";
+      }
+
+      else {
+        direction =
+          "연결통로를 이용하여 본관으로 이동한 뒤,<br>" +
+          "해당 층에서 코너를 돌아 이동하세요.";
+      }
+    }
+result =
+  "📍 본관 " + endInfo.floor + "층으로 이동하세요.<br><br>" +
+  direction +
+  "<br><br>자세한 위치는 해당 건물 지도를 참고해주세요.";
+  }
+  // ================= 다른 건물 =================
+  else {
+    result =
+      startInfo.building +
+      "에서 " +
+      endInfo.building +
+      " " +
+      endInfo.floor +
+      "층으로 이동해주세요.<br><br>" +
+      "자세한 위치는 해당 건물 지도를 참고해주세요.";
+  }
+
+  document.getElementById("result").innerHTML = result;
+}
+
+
+</script>
+
+<h3 id="result"></h3>
+   </body>
+    </html>
+   
+    <button onclick="location.href='teacher.html'">
+👨‍🏫 선생님 찾기
+</button>
+<script src="data.js"></script>
+<script src="graph.js"></script>
+<script src="pathfinder.js"></script>
+<script src="guide.js"></script>
+<script src="teacher.js"></script>
+<script src="imageMap.js"></script>
